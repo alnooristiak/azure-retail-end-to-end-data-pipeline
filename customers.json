@@ -1,0 +1,452 @@
+[
+  {
+    "customer_id": 101,
+    "first_name": "Tanvir",
+    "last_name": "Ahmed",
+    "email": "user101@example.com",
+    "phone": "01711234561",
+    "city": "Dhaka",
+    "registration_date": "2023-09-14"
+  },
+  {
+    "customer_id": 102,
+    "first_name": "Nusrat",
+    "last_name": "Jahan",
+    "email": "user102@example.com",
+    "phone": "01819876542",
+    "city": "Chattogram",
+    "registration_date": "2024-01-21"
+  },
+  {
+    "customer_id": 103,
+    "first_name": "Sadia",
+    "last_name": "Islam",
+    "email": "user103@example.com",
+    "phone": "01912345673",
+    "city": "Sylhet",
+    "registration_date": "2023-07-10"
+  },
+  {
+    "customer_id": 104,
+    "first_name": "Mehedi",
+    "last_name": "Hasan",
+    "email": "user104@example.com",
+    "phone": "01671234564",
+    "city": "Gazipur",
+    "registration_date": "2024-02-05"
+  },
+  {
+    "customer_id": 105,
+    "first_name": "Farhana",
+    "last_name": "Akter",
+    "email": "user105@example.com",
+    "phone": "01552345675",
+    "city": "Khulna",
+    "registration_date": "2023-06-28"
+  },
+  {
+    "customer_id": 106,
+    "first_name": "Ariful",
+    "last_name": "Haque",
+    "email": "user106@example.com",
+    "phone": "01311234566",
+    "city": "Rajshahi",
+    "registration_date": "2024-03-10"
+  },
+  {
+    "customer_id": 107,
+    "first_name": "Tasnim",
+    "last_name": "Chowdhury",
+    "email": "user107@example.com",
+    "phone": "01712345677",
+    "city": "Narayanganj",
+    "registration_date": "2023-05-12"
+  },
+  {
+    "customer_id": 108,
+    "first_name": "Rakibul",
+    "last_name": "Alam",
+    "email": "user108@example.com",
+    "phone": "01821234568",
+    "city": "Cumilla",
+    "registration_date": "2023-08-19"
+  },
+  {
+    "customer_id": 109,
+    "first_name": "Maliha",
+    "last_name": "Rahman",
+    "email": "user109@example.com",
+    "phone": "01921234569",
+    "city": "Dhaka",
+    "registration_date": "2024-04-01"
+  },
+  {
+    "customer_id": 110,
+    "first_name": "Sabbir",
+    "last_name": "Hossain",
+    "email": "user110@example.com",
+    "phone": "01681234570",
+    "city": "Chattogram",
+    "registration_date": "2023-10-14"
+  },
+  {
+    "customer_id": 111,
+    "first_name": "Sumaiya",
+    "last_name": "Sultana",
+    "email": "user111@example.com",
+    "phone": "01731234571",
+    "city": "Sylhet",
+    "registration_date": "2024-01-01"
+  },
+  {
+    "customer_id": 112,
+    "first_name": "Mahmudul",
+    "last_name": "Karim",
+    "email": "user112@example.com",
+    "phone": "01831234572",
+    "city": "Gazipur",
+    "registration_date": "2023-09-30"
+  },
+  {
+    "customer_id": 113,
+    "first_name": "Jannatul",
+    "last_name": "Ferdous",
+    "email": "user113@example.com",
+    "phone": "01931234573",
+    "city": "Khulna",
+    "registration_date": "2024-02-18"
+  },
+  {
+    "customer_id": 114,
+    "first_name": "Tariqul",
+    "last_name": "Islam",
+    "email": "user114@example.com",
+    "phone": "01531234574",
+    "city": "Rajshahi",
+    "registration_date": "2023-11-25"
+  },
+  {
+    "customer_id": 115,
+    "first_name": "Nabila",
+    "last_name": "Yasmin",
+    "email": "user115@example.com",
+    "phone": "01321234575",
+    "city": "Narayanganj",
+    "registration_date": "2023-07-05"
+  },
+  {
+    "customer_id": 116,
+    "first_name": "Kamrul",
+    "last_name": "Hasan",
+    "email": "user116@example.com",
+    "phone": "01741234576",
+    "city": "Cumilla",
+    "registration_date": "2023-06-15"
+  },
+  {
+    "customer_id": 117,
+    "first_name": "Fariha",
+    "last_name": "Tabassum",
+    "email": "user117@example.com",
+    "phone": "01841234577",
+    "city": "Dhaka",
+    "registration_date": "2024-03-01"
+  },
+  {
+    "customer_id": 118,
+    "first_name": "Zahid",
+    "last_name": "Mahmud",
+    "email": "user118@example.com",
+    "phone": "01941234578",
+    "city": "Chattogram",
+    "registration_date": "2023-04-22"
+  },
+  {
+    "customer_id": 119,
+    "first_name": "Nayeem",
+    "last_name": "Uddin",
+    "email": "user119@example.com",
+    "phone": "01611234579",
+    "city": "Sylhet",
+    "registration_date": "2023-08-10"
+  },
+  {
+    "customer_id": 120,
+    "first_name": "Sharmin",
+    "last_name": "Nahar",
+    "email": "user120@example.com",
+    "phone": "01751234580",
+    "city": "Gazipur",
+    "registration_date": "2023-12-01"
+  },
+  {
+    "customer_id": 121,
+    "first_name": "Shafiqul",
+    "last_name": "Alam",
+    "email": "user121@example.com",
+    "phone": "01851234581",
+    "city": "Khulna",
+    "registration_date": "2024-01-10"
+  },
+  {
+    "customer_id": 122,
+    "first_name": "Tania",
+    "last_name": "Sultana",
+    "email": "user122@example.com",
+    "phone": "01951234582",
+    "city": "Rajshahi",
+    "registration_date": "2023-09-20"
+  },
+  {
+    "customer_id": 123,
+    "first_name": "Asif",
+    "last_name": "Iqbal",
+    "email": "user123@example.com",
+    "phone": "01511234583",
+    "city": "Narayanganj",
+    "registration_date": "2024-02-25"
+  },
+  {
+    "customer_id": 124,
+    "first_name": "Roksana",
+    "last_name": "Begum",
+    "email": "user124@example.com",
+    "phone": "01331234584",
+    "city": "Cumilla",
+    "registration_date": "2023-11-15"
+  },
+  {
+    "customer_id": 125,
+    "first_name": "Tahmid",
+    "last_name": "Khan",
+    "email": "user125@example.com",
+    "phone": "01761234585",
+    "city": "Dhaka",
+    "registration_date": "2024-04-05"
+  },
+  {
+    "customer_id": 126,
+    "first_name": "Mst. Ayesha",
+    "last_name": "Siddika",
+    "email": "user126@example.com",
+    "phone": "01861234586",
+    "city": "Chattogram",
+    "registration_date": "2023-07-17"
+  },
+  {
+    "customer_id": 127,
+    "first_name": "Rashedul",
+    "last_name": "Bari",
+    "email": "user127@example.com",
+    "phone": "01961234587",
+    "city": "Sylhet",
+    "registration_date": "2023-08-30"
+  },
+  {
+    "customer_id": 128,
+    "first_name": "Samira",
+    "last_name": "Haque",
+    "email": "user128@example.com",
+    "phone": "01621234588",
+    "city": "Gazipur",
+    "registration_date": "2023-06-11"
+  },
+  {
+    "customer_id": 129,
+    "first_name": "Mushfiqur",
+    "last_name": "Rahim",
+    "email": "user129@example.com",
+    "phone": "01771234589",
+    "city": "Khulna",
+    "registration_date": "2024-02-12"
+  },
+  {
+    "customer_id": 130,
+    "first_name": "Tanjina",
+    "last_name": "Akter",
+    "email": "user130@example.com",
+    "phone": "01871234590",
+    "city": "Rajshahi",
+    "registration_date": "2023-12-22"
+  },
+  {
+    "customer_id": 131,
+    "first_name": "Nafis",
+    "last_name": "Fuad",
+    "email": "user131@example.com",
+    "phone": "01971234591",
+    "city": "Narayanganj",
+    "registration_date": "2023-10-05"
+  },
+  {
+    "customer_id": 132,
+    "first_name": "Rehana",
+    "last_name": "Parvin",
+    "email": "user132@example.com",
+    "phone": "01521234592",
+    "city": "Cumilla",
+    "registration_date": "2024-03-20"
+  },
+  {
+    "customer_id": 133,
+    "first_name": "Irfan",
+    "last_name": "Sajjad",
+    "email": "user133@example.com",
+    "phone": "01341234593",
+    "city": "Dhaka",
+    "registration_date": "2023-07-03"
+  },
+  {
+    "customer_id": 134,
+    "first_name": "Joya",
+    "last_name": "Ahsan",
+    "email": "user134@example.com",
+    "phone": "01781234594",
+    "city": "Chattogram",
+    "registration_date": "2023-08-08"
+  },
+  {
+    "customer_id": 135,
+    "first_name": "Sabina",
+    "last_name": "Yasmin",
+    "email": "user135@example.com",
+    "phone": "01881234595",
+    "city": "Sylhet",
+    "registration_date": "2023-06-29"
+  },
+  {
+    "customer_id": 136,
+    "first_name": "Nazmul",
+    "last_name": "Huda",
+    "email": "user136@example.com",
+    "phone": "01981234596",
+    "city": "Gazipur",
+    "registration_date": "2024-01-30"
+  },
+  {
+    "customer_id": 137,
+    "first_name": "Shirin",
+    "last_name": "Akter",
+    "email": "user137@example.com",
+    "phone": "01631234597",
+    "city": "Khulna",
+    "registration_date": "2023-05-06"
+  },
+  {
+    "customer_id": 138,
+    "first_name": "Yusuf",
+    "last_name": "Ali",
+    "email": "user138@example.com",
+    "phone": "01791234598",
+    "city": "Rajshahi",
+    "registration_date": "2023-10-18"
+  },
+  {
+    "customer_id": 139,
+    "first_name": "Humayra",
+    "last_name": "Kabir",
+    "email": "user139@example.com",
+    "phone": "01891234599",
+    "city": "Narayanganj",
+    "registration_date": "2024-03-08"
+  },
+  {
+    "customer_id": 140,
+    "first_name": "Wasim",
+    "last_name": "Akram",
+    "email": "user140@example.com",
+    "phone": "01991234600",
+    "city": "Cumilla",
+    "registration_date": "2023-09-07"
+  },
+  {
+    "customer_id": 141,
+    "first_name": "Raisa",
+    "last_name": "Tasnim",
+    "email": "user141@example.com",
+    "phone": "01541234601",
+    "city": "Dhaka",
+    "registration_date": "2024-02-27"
+  },
+  {
+    "customer_id": 142,
+    "first_name": "Lutfur",
+    "last_name": "Rahman",
+    "email": "user142@example.com",
+    "phone": "01351234602",
+    "city": "Chattogram",
+    "registration_date": "2023-04-25"
+  },
+  {
+    "customer_id": 143,
+    "first_name": "Popy",
+    "last_name": "Khatun",
+    "email": "user143@example.com",
+    "phone": "01701234603",
+    "city": "Sylhet",
+    "registration_date": "2023-08-16"
+  },
+  {
+    "customer_id": 144,
+    "first_name": "Abdur",
+    "last_name": "Razzak",
+    "email": "user144@example.com",
+    "phone": "01801234604",
+    "city": "Gazipur",
+    "registration_date": "2024-01-06"
+  },
+  {
+    "customer_id": 145,
+    "first_name": "Rina",
+    "last_name": "Khanam",
+    "email": "user145@example.com",
+    "phone": "01901234605",
+    "city": "Khulna",
+    "registration_date": "2023-11-09"
+  },
+  {
+    "customer_id": 146,
+    "first_name": "Delwar",
+    "last_name": "Hossain",
+    "email": "user146@example.com",
+    "phone": "01641234606",
+    "city": "Rajshahi",
+    "registration_date": "2023-07-27"
+  },
+  {
+    "customer_id": 147,
+    "first_name": "Shahnaz",
+    "last_name": "Parvin",
+    "email": "user147@example.com",
+    "phone": "01715234607",
+    "city": "Narayanganj",
+    "registration_date": "2023-10-12"
+  },
+  {
+    "customer_id": 148,
+    "first_name": "Masud",
+    "last_name": "Rana",
+    "email": "user148@example.com",
+    "phone": "01815234608",
+    "city": "Cumilla",
+    "registration_date": "2024-02-15"
+  },
+  {
+    "customer_id": 149,
+    "first_name": "Tanjila",
+    "last_name": "Haque",
+    "email": "user149@example.com",
+    "phone": "01915234609",
+    "city": "Dhaka",
+    "registration_date": "2023-06-20"
+  },
+  {
+    "customer_id": 150,
+    "first_name": "Aminul",
+    "last_name": "Islam",
+    "email": "user150@example.com",
+    "phone": "01561234610",
+    "city": "Chattogram",
+    "registration_date": "2023-05-31"
+  }
+]
